@@ -123,7 +123,7 @@ I am Skyler Luo, an undergraduate student majoring in Intelligent Science and Te
 <li><em>2025.09</em> <strong>Third Prize</strong> (Jiangsu Division), Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)</li>
 <li><em>2025.08</em> <strong>Second Prize (National Final)</strong>, RoboCom AI &amp; Robotics Competition (RAICOM)</li>
 <li><em>2025.07</em> <strong>Second Prize</strong> (Jiangsu Division), RoboCom AI &amp; Robotics Competition (RAICOM)</li>
-<li><em>2025.06</em> <strong>Honorable Mention</strong>, 2025 Low-altitude Industry Innovation Contest<br>
+<li><em>2025.06</em> <strong>Honorable Mention (National Final)</strong>, 2025 Low-altitude Industry Innovation Contest<br>
 <em>(Project: "Dome Vision: UAV AI-based Intelligent Inspection System for Building Facades")</em></li>
 <li><em>2025.05</em> <strong>Second Prize</strong> (Jiangsu Division) in C/C++ Programming, the 16th Lanqiao Cup National Software and Information Technology Professionals Competition</li>
 <li><em>2025.05</em> <strong>Honorable Mention</strong> (School-level Final), the 19th "Challenge Cup" National Undergraduate Extracurricular Academic Science and Technology Works Competition<br>
@@ -138,7 +138,7 @@ I am Skyler Luo, an undergraduate student majoring in Intelligent Science and Te
 <li><em>2025.09</em> <strong>三等奖</strong>（江苏赛区），全国大学生数学建模竞赛</li>
 <li><em>2025.08</em> <strong>二等奖（全国总决赛）</strong>，睿抗机器人开发者大赛</li>
 <li><em>2025.07</em> <strong>二等奖</strong>（江苏赛区），睿抗机器人开发者大赛</li>
-<li><em>2025.06</em> <strong>优秀奖</strong>，2025年低空产业创新大赛<br>
+<li><em>2025.06</em> <strong>优秀奖（全国总决赛）</strong>，2025年低空产业创新大赛<br>
 <em>（项目：「穹顶慧眼：基于无人机 AI 的建筑外立面智能巡检体系」）</em></li>
 <li><em>2025.05</em> <strong>二等奖</strong>（江苏赛区，C/C++程序设计），第十六届蓝桥杯全国软件和信息技术专业人才大赛</li>
 <li><em>2025.05</em> <strong>优秀奖</strong>（校级决赛），第十九届「挑战杯」全国大学生课外学术科技作品竞赛<br>
@@ -178,6 +178,7 @@ I am Skyler Luo, an undergraduate student majoring in Intelligent Science and Te
 
 <div class="lang-en" style="display: none;">
 <ul>
+<li><em>2026.06</em> College English Test Band 4 (CET-4)</li>
 <li><em>2024.09</em> PAT Computer Ability Test - Programming (Basic Level) (Full Score: <strong>100/100</strong>)</li>
 <li><em>2024.09</em> National Computer Rank Examination (NCRE) Grade 2 Certificate</li>
 </ul>
@@ -185,6 +186,7 @@ I am Skyler Luo, an undergraduate student majoring in Intelligent Science and Te
 
 <div class="lang-zh" style="display: none;">
 <ul>
+<li><em>2026.06</em> 全国大学生英语四级证书（CET-4）</li>
 <li><em>2024.09</em> PAT 计算机能力测试 - 编程（基础级）（满分：<strong>100/100</strong>）</li>
 <li><em>2024.09</em> 全国计算机等级考试二级证书</li>
 </ul>
