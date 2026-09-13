@@ -154,10 +154,10 @@ I am Skyler Luo, an undergraduate student majoring in Intelligent Science and Te
 <div class="lang-en" style="display: none;">
 <ul>
 <li><em>2025.12</em> Third-class Outstanding Student Scholarship (2024-2025 Academic Year), Jinling Institute of Technology</li>
-<li><em>2025.10</em> "Merit Student" Title (2024-2025 Academic Year), Jinling Institute of Technology</li>
+<li><em>2025.12</em> "Merit Student" Title (2024-2025 Academic Year), Jinling Institute of Technology</li>
 <li><em>2025.05</em> "Learning Pacemaker" Title, School of Software Engineering</li>
 <li><em>2024.12</em> Third-class Outstanding Student Scholarship (2023-2024 Academic Year), Jinling Institute of Technology</li>
-<li><em>2024.10</em> "Merit Student" Title (2023-2024 Academic Year), Jinling Institute of Technology</li>
+<li><em>2024.12</em> "Merit Student" Title (2023-2024 Academic Year), Jinling Institute of Technology</li>
 <li><em>2024.06</em> "Outstanding Club Member" Title, Jinling Institute of Technology</li>
 </ul>
 </div>
@@ -165,10 +165,10 @@ I am Skyler Luo, an undergraduate student majoring in Intelligent Science and Te
 <div class="lang-zh" style="display: none;">
 <ul>
 <li><em>2025.12</em> 三等优秀学生奖学金（2024-2025学年），金陵科技学院</li>
-<li><em>2025.10</em> 「三好学生」荣誉称号（2024-2025学年），金陵科技学院</li>
+<li><em>2025.12</em> 「三好学生」荣誉称号（2024-2025学年），金陵科技学院</li>
 <li><em>2025.05</em> 「学习标兵」荣誉称号，软件工程学院</li>
 <li><em>2024.12</em> 三等优秀学生奖学金（2023-2024学年），金陵科技学院</li>
-<li><em>2024.10</em> 「三好学生」荣誉称号（2023-2024学年），金陵科技学院</li>
+<li><em>2024.12</em> 「三好学生」荣誉称号（2023-2024学年），金陵科技学院</li>
 <li><em>2024.06</em> 「优秀社团成员」荣誉称号，金陵科技学院</li>
 </ul>
 </div>
