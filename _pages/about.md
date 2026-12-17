@@ -25,6 +25,7 @@ I am Skyler Luo, an undergraduate student majoring in Intelligent Science and Te
 
 <div class="lang-en" style="display: none;">
 <ul>
+<li><em>2026.12</em>: &nbsp;🎉 Received the Second-class Outstanding Student Scholarship from Jinling Institute of Technology for the 2025-2026 academic year.</li>
 <li><em>2026.12</em>: &nbsp;🎉 Received the "Library Study Star" title at Jinling Institute of Technology's 2026 Reading and Culture Festival.</li>
 <li><em>2026.07</em>: &nbsp;🎉 Registration of Software Copyright "Scientific Research Achievement Exhibition and Collaboration Management System V1.0".</li>
 <li><em>2026.06</em>: &nbsp;🎉 Registration of Software Copyright "iFly Flight Booking System V1.0".</li>
@@ -35,6 +36,7 @@ I am Skyler Luo, an undergraduate student majoring in Intelligent Science and Te
 
 <div class="lang-zh" style="display: none;">
 <ul>
+<li><em>2026.12</em>: &nbsp;🎉 获得金陵科技学院2025-2026学年二等优秀学生奖学金。</li>
 <li><em>2026.12</em>: &nbsp;🎉 在金陵科技学院2026年读书文化节获评「图书馆研学之星」。</li>
 <li><em>2026.07</em>: &nbsp;🎉 软件著作权「科研成果展示与协作管理系统 V1.0」登记成功。</li>
 <li><em>2026.06</em>: &nbsp;🎉 软件著作权「iFly 飞机订票系统 V1.0」登记成功。</li>
@@ -155,6 +157,7 @@ I am Skyler Luo, an undergraduate student majoring in Intelligent Science and Te
 
 <div class="lang-en" style="display: none;">
 <ul>
+<li><em>2026.12</em> Second-class Outstanding Student Scholarship (2025-2026 Academic Year), Jinling Institute of Technology</li>
 <li><em>2026.12</em> "Library Study Star" Title, awarded by the Jinling Institute of Technology Library at the 2026 Reading and Culture Festival</li>
 <li><em>2025.12</em> Third-class Outstanding Student Scholarship (2024-2025 Academic Year), Jinling Institute of Technology</li>
 <li><em>2025.12</em> "Merit Student" Title (2024-2025 Academic Year), Jinling Institute of Technology</li>
@@ -167,6 +170,7 @@ I am Skyler Luo, an undergraduate student majoring in Intelligent Science and Te
 
 <div class="lang-zh" style="display: none;">
 <ul>
+<li><em>2026.12</em> 二等优秀学生奖学金（2025-2026学年），金陵科技学院</li>
 <li><em>2026.12</em> 「图书馆研学之星」荣誉称号（2026年读书文化节），金陵科技学院图书馆</li>
 <li><em>2025.12</em> 三等优秀学生奖学金（2024-2025学年），金陵科技学院</li>
 <li><em>2025.12</em> 「三好学生」荣誉称号（2024-2025学年），金陵科技学院</li>
