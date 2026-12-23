@@ -149,7 +149,7 @@ details[open] > summary::after { transform: translateY(2px) rotate(225deg); }
 .archive summary:hover, .archive[open] summary { background: var(--soft); border-color: transparent; }
 .archive[open] ul { margin-top: 8px; }
 .series summary .years { margin-left: auto; }
-.competitions li > div { display: grid; grid-template-columns: 1fr 245px; gap: 16px; }
+.competitions li > div { display: grid; grid-template-columns: 1fr 17.5rem; gap: 16px; }
 .competition-heading, #filters { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .competition-heading { justify-content: space-between; margin: 20px 0 10px; }
 .competition-heading h3 { margin: 0; }
@@ -194,10 +194,9 @@ html[lang=zh] #level { width: 122px; }
 }
 .filtering > summary { display: none; }
 .competitions li + li { border-top: 1px solid var(--line); }
-.competitions .award { order: 1; display: grid; grid-template-columns: 1fr 140px; align-items: start; line-height: 26px; }
-.competitions .award strong { order: 1; margin: 0; justify-self: end; }
+.competitions .award { order: 1; display: grid; grid-template-columns: 1fr max-content; column-gap: 10px; align-items: start; line-height: 26px; }
+.competitions .award strong { order: 1; margin: 0; justify-self: end; white-space: nowrap; }
 html[lang=zh] .competitions li > div { grid-template-columns: 1fr 165px; }
-html[lang=zh] .competitions .award { grid-template-columns: 1fr 74px; }
 .education { justify-content: space-between; flex-wrap: wrap; gap: 4px; }
 .project { border-left: 3px solid var(--accent); padding-left: 18px; margin-top: 18px; }
 .project h3 { margin: 0; }
@@ -238,7 +237,7 @@ small { display: inline-block; color: var(--accent); background: var(--soft); bo
   .ready nav a[aria-current], .ready nav a:hover { background: var(--soft); }
   .contact { gap: 5px; font-size: 13px; }
   html .competitions li > div, html[lang=zh] .competitions li > div { display: flex; flex-direction: column; gap: 2px; }
-  html .competitions .award, html[lang=zh] .competitions .award { order: -1; display: flex; gap: 10px; }
+  .competitions .award { order: -1; display: flex; flex-wrap: wrap; row-gap: 3px; }
   .bar { flex-wrap: wrap; gap: 0; padding-top: 9px; }
   nav { order: 3; width: 100%; overflow-x: auto; scrollbar-width: none; }
   nav a { padding: 10px 0 8px; }
