@@ -1,0 +1,35 @@
+{% assign records = entries | sort: 'date' | reverse %}
+{% assign dates = records | map: 'date' | uniq %}
+{% assign count = 0 %}
+<ul class="records {{ group }}">
+{% for date in dates %}
+  {% assign month = entries | where: 'date', date %}
+  {% for item in month %}
+    {% if standalone and item.series %}{% continue %}{% endif %}
+    {% if count == limit %}
+      </ul>
+      <details class="archive"><summary><span class="more"><span lang="en">Show older entries</span><span lang="zh">查看往期记录</span> ({{ records.size | minus: limit }})</span><span class="less"><span lang="en">Show less</span><span lang="zh">收起往期记录</span></span></summary>
+      <ul class="records {{ group }}">
+    {% endif %}
+    <li{% if item.level %} data-level="{{ item.level }}"{% endif %}{% if group == 'news' and forloop.first == false and count != limit %} class="same-month"{% endif %}>
+      <time datetime="{{ date | replace: '.', '-' }}">{{ date }}</time>
+      <div>
+        {% if item.level %}
+          {% assign level = profile.levels[item.level] %}
+          {% assign prize = profile.prizes[item.prize] %}
+          <div class="award"><strong class="{{ item.prize }}"><span lang="en">{{ prize.en }}</span><span lang="zh">{{ prize.zh }}</span></strong>
+          <span lang="en">{{ level.en }}</span><span lang="zh">{{ level.zh }}</span></div>
+        {% endif %}
+        {% if group == 'news' %}
+          <span lang="en">{{ item.news_en | default: item.en | escape }}</span>
+          <span lang="zh">{{ item.news_zh | default: item.zh | escape }}</span>
+        {% else %}
+          <span lang="en">{{ item.en | escape }}</span><span lang="zh">{{ item.zh | escape }}</span>
+        {% endif %}
+      </div>
+    </li>
+    {% assign count = count | plus: 1 %}
+  {% endfor %}
+{% endfor %}
+</ul>
+{% if count > limit %}</details>{% endif %}

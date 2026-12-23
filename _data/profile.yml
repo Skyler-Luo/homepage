@@ -1,0 +1,164 @@
+# Quote YYYY.MM dates. Set news: true to also show an honor in News.
+projects:
+  - en: Multi-task Traffic Visual Perception Model Based on a Lightweight Transformer
+    zh: 基于轻量级 Transformer 的多任务交通视觉感知模型
+    summary_en: I developed a lightweight Transformer model to perform multiple visual perception tasks jointly in traffic scenes.
+    summary_zh: 我采用轻量级 Transformer 架构，将交通场景中的多项视觉感知任务整合到一个模型中。
+    program_en: Jiangsu Provincial Training Program of Innovation and Entrepreneurship for Undergraduates
+    program_zh: 江苏省大学生创新创业训练计划项目（省级）
+    period: 2025.05 – 2026.04
+    completed: true
+news:
+  - date: '2026.07'
+    en: Registered the software copyright for "Scientific Research Achievement Exhibition and Collaboration Management System V1.0".
+    zh: 软件著作权「科研成果展示与协作管理系统 V1.0」登记成功。
+  - date: '2026.06'
+    en: Registered the software copyright for "iFly Flight Booking System V1.0".
+    zh: 软件著作权「iFly 飞机订票系统 V1.0」登记成功。
+  - date: '2026.04'
+    en: Provincial innovation project "Multi-task Traffic Visual Perception Model based on Lightweight Transformer" successfully concluded!
+    zh: 省级大创项目「基于轻量级Transformer的多任务交通视觉感知模型」顺利结题！
+  - date: '2026.01'
+    en: Registered the software copyright for "Transformer-based Multi-task Traffic Visual Perception System V1.0".
+    zh: 软件著作权「基于 Transformer 的多任务交通视觉感知系统 V1.0」登记成功。
+honors:
+  - date: '2026.12'
+    en: Second-Class Scholarship for Outstanding Students (2025-2026 Academic Year), Jinling Institute of Technology
+    zh: 二等优秀学生奖学金（2025-2026学年），金陵科技学院
+    news: true
+    news_en: Received the Second-Class Scholarship for Outstanding Students from Jinling Institute of Technology for the 2025-2026 academic year.
+    news_zh: 获得金陵科技学院2025-2026学年二等优秀学生奖学金。
+    series: scholarship
+  - date: '2026.12'
+    en: Merit Student Award (2025-2026 Academic Year), Jinling Institute of Technology
+    zh: 「三好学生」荣誉称号（2025-2026学年），金陵科技学院
+    news: true
+    news_en: Named a "Merit Student" at Jinling Institute of Technology for the 2025-2026 academic year.
+    news_zh: 获评金陵科技学院2025-2026学年「三好学生」。
+    series: merit
+  - date: '2026.12'
+    en: Library Study Star Award, 2026 Reading and Culture Festival, Jinling Institute of Technology Library
+    zh: 「图书馆研学之星」荣誉称号（2026年读书文化节），金陵科技学院图书馆
+    news: true
+    news_en: Received the "Library Study Star" title at Jinling Institute of Technology's 2026 Reading and Culture Festival.
+    news_zh: 在金陵科技学院2026年读书文化节获评「图书馆研学之星」。
+  - date: '2025.12'
+    en: Third-Class Scholarship for Outstanding Students (2024-2025 Academic Year), Jinling Institute of Technology
+    zh: 三等优秀学生奖学金（2024-2025学年），金陵科技学院
+    series: scholarship
+  - date: '2025.12'
+    en: Merit Student Award (2024-2025 Academic Year), Jinling Institute of Technology
+    zh: 「三好学生」荣誉称号（2024-2025学年），金陵科技学院
+    series: merit
+  - date: '2025.05'
+    en: Award for Academic Excellence, School of Software Engineering
+    zh: 「学习标兵」荣誉称号，软件工程学院
+  - date: '2024.12'
+    en: Third-Class Scholarship for Outstanding Students (2023-2024 Academic Year), Jinling Institute of Technology
+    zh: 三等优秀学生奖学金（2023-2024学年），金陵科技学院
+    series: scholarship
+  - date: '2024.12'
+    en: Merit Student Award (2023-2024 Academic Year), Jinling Institute of Technology
+    zh: 「三好学生」荣誉称号（2023-2024学年），金陵科技学院
+    series: merit
+  - date: '2024.06'
+    en: Outstanding Club Member Award, Jinling Institute of Technology
+    zh: 「优秀社团成员」荣誉称号，金陵科技学院
+competitions:
+  - date: '2025.09'
+    en: Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)
+    zh: 全国大学生数学建模竞赛
+    level: jiangsu
+    prize: third
+  - date: '2025.08'
+    en: RoboCom AI & Robotics Competition (RAICOM)
+    zh: 睿抗机器人开发者大赛
+    level: national
+    prize: second
+  - date: '2025.07'
+    en: RoboCom AI & Robotics Competition (RAICOM)
+    zh: 睿抗机器人开发者大赛
+    level: jiangsu
+    prize: second
+  - date: '2025.06'
+    en: '2025 Low-altitude Industry Innovation Contest (Project: "Dome Vision: UAV AI-based Intelligent Inspection System for Building Facades")'
+    zh: 2025年低空产业创新大赛 （项目：「穹顶慧眼：基于无人机 AI 的建筑外立面智能巡检体系」）
+    level: national
+    prize: mention
+  - date: '2025.05'
+    en: 16th Lanqiao Cup National Software and Information Technology Professionals Competition · C/C++ Programming
+    zh: 第十六届蓝桥杯全国软件和信息技术专业人才大赛 · C/C++程序设计
+    level: jiangsu
+    prize: second
+  - date: '2025.05'
+    en: '19th "Challenge Cup" National Undergraduate Extracurricular Academic Science and Technology Works Competition (Project: "Traffic Eagle Eye: Founder of Collaborative Sensing for Urban Smart Traffic 5G Base Stations")'
+    zh: 第十九届「挑战杯」全国大学生课外学术科技作品竞赛 （项目：「交通鹰眼-城市智慧交通5G基站协同感知奠基者」）
+    level: campus
+    prize: mention
+  - date: '2024.11'
+    en: National College Computer Ability Challenge (NCCCU)
+    zh: 全国高校计算机能力挑战赛
+    level: east
+    prize: third
+  - date: '2024.04'
+    en: 15th Lanqiao Cup National Software and Information Technology Professionals Competition · Python Programming
+    zh: 第十五届蓝桥杯全国软件和信息技术专业人才大赛 · Python程序设计
+    level: jiangsu
+    prize: third
+software:
+  - id: 2026SR0833789
+    en: Scientific Research Achievement Exhibition and Collaboration Management System
+    zh: 科研成果展示与协作管理系统
+    version: V1.0
+  - id: 2026SR0667066
+    en: iFly Flight Booking System
+    zh: iFly 飞机订票系统
+    version: V1.0
+  - id: 2026SR0047736
+    en: Transformer-based Multi-task Traffic Visual Perception System
+    zh: 基于 Transformer 的多任务交通视觉感知系统
+    version: V1.0
+  - id: 2024SR2157775
+    en: Django-based Laboratory Progress Management System
+    zh: 基于 Django 的实验进展管理系统
+    version: V1.0
+certificates:
+  - date: '2026.06'
+    en: College English Test Band 4 (CET-4)
+    zh: 全国大学生英语四级证书（CET-4）
+  - date: '2024.09'
+    en: 'PAT Computer Ability Test - Programming (Basic Level) (Full Score: 100/100)'
+    zh: PAT 计算机能力测试 - 编程（基础级）（满分：100/100）
+  - date: '2024.09'
+    en: National Computer Rank Examination (NCRE) Grade 2 Certificate
+    zh: 全国计算机等级考试二级证书
+levels:
+  jiangsu:
+    en: Jiangsu
+    zh: 江苏赛区
+  national:
+    en: National final
+    zh: 全国总决赛
+  campus:
+    en: Campus final
+    zh: 校级决赛
+  east:
+    en: East China
+    zh: 华东赛区
+series:
+  scholarship:
+    en: Outstanding Student Scholarship
+    zh: 优秀学生奖学金
+  merit:
+    en: Merit Student Award
+    zh: 三好学生
+prizes:
+  second:
+    en: Second Prize
+    zh: 二等奖
+  third:
+    en: Third Prize
+    zh: 三等奖
+  mention:
+    en: Honorable Mention
+    zh: 优秀奖

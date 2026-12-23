@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Skyler Luo"
-description              : "Personal Homepage of Skyler Luo"
+description              : "Skyler Luo, Intelligent Science and Technology undergraduate at Jinling Institute of Technology. Research in computer vision, lightweight Transformers and multi-task learning for intelligent transportation."
 repository               : "Skyler-Luo/homepage"
 baseurl                  : "/homepage"  # the subpath of your site, e.g. /blog
 url                      : "https://skyler-luo.github.io"  # the base hostname & protocol

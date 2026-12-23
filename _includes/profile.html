@@ -1,0 +1,141 @@
+<div class="homepage">
+{% assign profile = site.data.profile %}
+<header>
+  <div class="bar">
+    <a class="brand" href="#top">Resume</a>
+    <nav id="sections">
+      <a href="#about-me"><span lang="en">About</span><span lang="zh">关于我</span></a>
+      <a href="#-news"><span lang="en">News</span><span lang="zh">动态</span></a>
+      <a href="#-educations"><span lang="en">Education</span><span lang="zh">教育经历</span></a>
+      <a href="#-research-projects"><span lang="en">Research</span><span lang="zh">研究项目</span></a>
+      <a href="#-software-copyrights"><span lang="en">Software</span><span lang="zh">软件著作权</span></a>
+      <a href="#-honors-and-awards"><span lang="en">Honors</span><span lang="zh">荣誉奖项</span></a>
+      <a href="#skills"><span lang="en">Certifications</span><span lang="zh">证书</span></a>
+    </nav>
+    <div class="controls" hidden>
+      <div class="languages">
+        <button data-lang="en">EN</button><button data-lang="zh">中文</button>
+      </div>
+      <button class="square" id="theme">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="icon light"><path d="M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0 M12 2v2 M12 20v2 M2 12h2 M20 12h2 M5 5l1.4 1.4 M17.6 17.6L19 19 M5 19l1.4-1.4 M17.6 6.4L19 5"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="icon dark"><path d="M20.9 13.35A9 9 0 1 1 10.65 3.1a7.5 7.5 0 0 0 10.25 10.25Z"/></svg>
+      </button>
+      <button class="square" id="menu" aria-controls="sections" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon menu"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span class="sr" lang="en">Navigation</span><span class="sr" lang="zh">导航</span></button>
+    </div>
+  </div>
+</header>
+<div class="columns">
+  <aside>
+    <img src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name }}" width="166" height="166">
+    <div>
+      <h1>{{ site.author.name }}</h1>
+      <p lang="en">Undergraduate student<br>Jinling Institute of Technology</p>
+      <p lang="zh">本科生 · 金陵科技学院</p>
+      <div class="contact"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon pin"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0 M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg><span lang="en">{{ site.author.location }}</span><span lang="zh">中国 · 南京</span></div>
+      <div class="contact"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon mail"><path d="M2 5h20v14H2z M2 5l10 8L22 5"/></svg><a class="email" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+        <button class="square" id="copy" hidden><svg aria-hidden="true" viewBox="0 0 24 24" class="icon copy"><path d="M9 9h12v12H9z M15 6V3H3v12h3"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" class="icon check"><path d="M4 12l5 5L20 6"/></svg></button>
+      </div>
+      <a class="contact" href="https://github.com/{{ site.author.github }}"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon github"><path d="M9 22v-4c-4 1-4-2-6-2m12 6v-4c0-1-.2-1.6-.8-2.1 3.3-.4 6.8-1.6 6.8-7 0-1.5-.5-2.7-1.5-3.7.2-.6.6-2-.2-3.7 0 0-1.3-.4-4.1 1.5a15 15 0 0 0-6.4 0C6 1.1 4.7 1.5 4.7 1.5c-.8 1.7-.4 3.1-.2 3.7C3.5 6.2 3 7.4 3 8.9c0 5.4 3.5 6.6 6.8 7-.6.5-.8 1.2-.8 2.1"/></svg>GitHub ↗</a>
+      <div role="status" id="feedback"></div>
+    </div>
+  </aside>
+  <main>
+    <section id="about-me">
+      <h2><span lang="en">About Me</span><span lang="zh">关于我</span></h2>
+      <p lang="en">I study <strong>computer vision</strong> and deep learning for intelligent transportation. I’m particularly interested in how lightweight models can handle multiple visual perception tasks in traffic scenes.</p>
+      <p lang="zh">我的研究兴趣是<strong>计算机视觉</strong>与深度学习在智能交通中的应用。我尤其关注如何让一个轻量化模型同时完成多项交通场景感知任务。</p>
+      <div class="stats">
+        <a href="#-research-projects"><b>{{ profile.projects.size }}</b><span lang="en">Projects</span><span lang="zh">科研项目</span></a>
+        <a href="#-software-copyrights"><b>{{ profile.software.size }}</b><span lang="en">Copyrights</span><span lang="zh">软件著作权</span></a>
+        <a href="#-honors-and-awards"><b>{{ profile.competitions.size }}</b><span lang="en">Awards</span><span lang="zh">竞赛奖项</span></a>
+        <a href="#personal"><b>{{ profile.honors.size }}</b><span lang="en">Honors</span><span lang="zh">个人荣誉</span></a>
+      </div>
+    </section>
+    <section id="-news">
+      <h2><span lang="en">News</span><span lang="zh">近期动态</span></h2>
+      {% assign featured = profile.honors | where: 'news', true %}
+      {% assign entries = featured | concat: profile.news %}
+      {% assign group = 'news' %}
+      {% assign limit = 5 %}
+      {% include records.html %}
+    </section>
+    <section id="-educations">
+      <h2><span lang="en">Education</span><span lang="zh">教育经历</span></h2>
+      <div class="education">
+        <strong lang="en">Jinling Institute of Technology</strong><strong lang="zh">金陵科技学院</strong>
+        <time><span lang="en">Sep 2023 – Present</span><span lang="zh">2023.09 至今</span></time>
+      </div>
+      <p lang="en">B.S. in Intelligent Science and Technology, School of Software Engineering</p>
+      <p lang="zh">软件工程学院 · 智能科学与技术专业 · 本科</p>
+    </section>
+    <section id="-research-projects">
+      <h2><span lang="en">Research Experience</span><span lang="zh">研究方向与项目</span></h2>
+      <div class="topics"><span lang="en">Computer vision · Lightweight Transformers · Multi-task learning</span><span lang="zh">计算机视觉 · 轻量级 Transformer · 多任务学习</span></div>
+      {% for project in profile.projects %}
+        <article class="project">
+          <h3 lang="en">{{ project.en | escape }}</h3><h3 lang="zh">{{ project.zh | escape }}</h3>
+          <p lang="en">{{ project.summary_en | escape }}</p><p lang="zh">{{ project.summary_zh | escape }}</p>
+          <p class="meta" lang="en">{{ project.program_en | escape }}</p><p class="meta" lang="zh">{{ project.program_zh | escape }}</p>
+          <time>{{ project.period }}</time>
+          {% if project.completed %}<small><span lang="en">Completed</span><span lang="zh">已结题</span></small>{% endif %}
+        </article>
+      {% endfor %}
+    </section>
+    <section id="-software-copyrights">
+      <h2><span lang="en">Software Copyrights</span><span lang="zh">软件著作权</span></h2>
+      <ul class="software">
+        {% for item in profile.software %}
+        <li><div><span lang="en">{{ item.en | escape }}</span><span lang="zh">{{ item.zh | escape }}</span>
+        {% if item.version %}<span class="version">{{ item.version | escape }}</span>{% endif %}</div>
+        <code><span lang="en">Reg. No.</span><span lang="zh">登记号</span> {{ item.id }}</code></li>
+        {% endfor %}
+      </ul>
+    </section>
+    <section id="-honors-and-awards">
+      <h2><span lang="en">Honors &amp; Awards</span><span lang="zh">荣誉奖项</span></h2>
+      <div class="competition-heading">
+        <h3><span lang="en">Competition Awards</span><span lang="zh">竞赛奖项</span></h3>
+        <div id="filters" hidden>
+          <div class="filter"><select id="year"></select></div>
+          <div class="filter"><select id="level"></select></div>
+          <button id="reset-filters" hidden>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3.5 10A9 9 0 1 1 5 18"/></svg>
+            <span lang="en">Reset</span><span lang="zh">重置</span>
+          </button>
+        </div>
+      </div>
+      {% assign entries = profile.competitions %}
+      {% assign group = 'competitions' %}
+      {% assign limit = 4 %}
+      {% include records.html %}
+      <p id="empty" role="status" hidden><span lang="en">No awards match these filters.</span><span lang="zh">该年份和赛区暂无获奖记录。</span></p>
+      <h3 id="personal"><span lang="en">Scholarships &amp; Honors</span><span lang="zh">奖学金与个人荣誉</span></h3>
+      {% assign limit = profile.honors.size %}
+      {% assign group = 'honors' %}
+      {% for series in profile.series %}
+        {% assign entries = profile.honors | where: 'series', series[0] | sort: 'date' | reverse %}
+        {% if entries.size > 0 %}
+          <details class="series">
+            <summary>
+              <strong><span lang="en">{{ series[1].en }}</span><span lang="zh">{{ series[1].zh }}</span></strong>
+              <span class="years">{% for award in entries %}{{ award.date | slice: 0, 4 }}{% unless forloop.last %} · {% endunless %}{% endfor %}</span>
+            </summary>
+            {% include records.html %}
+          </details>
+        {% endif %}
+      {% endfor %}
+      {% assign entries = profile.honors %}
+      {% assign standalone = true %}
+      {% include records.html %}
+      {% assign standalone = false %}
+    </section>
+    <section id="skills">
+      <h2><span lang="en">Certifications</span><span lang="zh">证书</span></h2>
+      {% assign entries = profile.certificates %}
+      {% assign group = 'certificates' %}
+      {% include records.html %}
+    </section>
+  </main>
+</div>
+<a href="#top" class="back" hidden><svg aria-hidden="true" viewBox="0 0 24 24" class="icon up"><path d="M12 20V4M5 11l7-7 7 7"/></svg><span class="sr" lang="en">Back to top</span><span class="sr" lang="zh">返回顶部</span></a>
+</div>
