@@ -208,20 +208,22 @@ small { display: inline-block; color: var(--accent); background: var(--soft); bo
 .archive[open] .more, .archive:not([open]) .less { display: none; }
 .series { border-bottom: 1px solid var(--line); margin-bottom: 6px; }
 .series summary { width: 100%; font-size: 16px; }
-.years { color: var(--muted); padding-left: 10px; font-size: 14px; white-space: nowrap; }
+.years { color: var(--muted); padding-left: 10px; font-size: 14px; font-variant-numeric: tabular-nums; }
 @media (prefers-reduced-motion: no-preference) {
   section:target > h2, #personal:target { animation: highlight 1.6s ease-out; }
   @keyframes highlight { from { color: var(--accent); background-color: var(--soft); } }
   html { scroll-behavior: smooth; }
   .languages::before, nav a::after, summary::after, .filter::after { transition: transform .2s; }
   .square:active { transform: scale(.96); }
-  body, header, button, select, summary, .back { transition: color .18s, background-color .18s, border-color .18s; }
+  body, header, button, select, summary, .back { transition: color .18s, background-color .18s, border-color .18s, opacity .18s; }
   details[open] > ul { animation: reveal .18s ease-out; }
   @keyframes reveal { from { opacity: 0; transform: translateY(-3px); } }
 }
 .back { position: fixed; bottom: 20px; right: 16px; display: grid; place-items: center; width: 42px; height: 42px; border: 2px solid transparent; border-radius: 50%; color: var(--accent); background: linear-gradient(var(--bg),var(--bg)) padding-box, conic-gradient(var(--accent) var(--progress),var(--line) 0) border-box; box-shadow: 0 3px 14px #0002; }
 .back:hover { background: var(--accent); color: var(--bg); }
 @media (max-width: 1020px) {
+  .back.dimmed:not(:hover):not(:focus-visible) { opacity: .22; }
+  .series summary { flex-wrap: wrap; }
   .ready .bar { padding: 10px 0; }
   .ready #menu { display: grid; }
   .ready nav { display: none; }
@@ -261,6 +263,9 @@ small { display: inline-block; color: var(--accent); background: var(--soft); bo
   .languages button { width: 36px; }
   .contact { font-size: 13px; }
   .records li { grid-template-columns: 68px minmax(0,1fr); }
+  html[lang=en] .records li { grid-template-columns: 78px minmax(0,1fr); }
+  .back { bottom: max(12px, env(safe-area-inset-bottom)); right: 10px; }
+  .columns { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
   .news li { padding-left: 16px; }
   .bar { font-size: 14px; }
   .brand { font-size: 18px; }

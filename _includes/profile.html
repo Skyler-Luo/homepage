@@ -42,8 +42,8 @@
   <main>
     <section id="about-me">
       <h2><span lang="en">About Me</span><span lang="zh">关于我</span></h2>
-      <p lang="en">I study <strong>computer vision</strong> and deep learning for intelligent transportation. I’m particularly interested in how lightweight models can handle multiple visual perception tasks in traffic scenes.</p>
-      <p lang="zh">我的研究兴趣是<strong>计算机视觉</strong>与深度学习在智能交通中的应用。我尤其关注如何让一个轻量化模型同时完成多项交通场景感知任务。</p>
+      <p lang="en">I study Intelligent Science and Technology at Jinling Institute of Technology. My research interests include <strong>computer vision</strong> and deep learning, particularly lightweight neural networks and multi-task learning for visual perception.</p>
+      <p lang="zh">我是金陵科技学院智能科学与技术专业本科生。我的研究兴趣是<strong>计算机视觉</strong>与深度学习，尤其关注轻量化神经网络和多任务学习在视觉感知中的应用。</p>
     </section>
     <section id="-news">
       <h2><span lang="en">News</span><span lang="zh">近期动态</span></h2>
@@ -57,10 +57,10 @@
       <h2><span lang="en">Education</span><span lang="zh">教育经历</span></h2>
       <div class="education">
         <strong lang="en">Jinling Institute of Technology</strong><strong lang="zh">金陵科技学院</strong>
-        <time><span lang="en">Sep 2023 – Present</span><span lang="zh">2023.09 至今</span></time>
+        <time datetime="2023-09"><span lang="en">Sep 2023 – Present</span><span lang="zh">2023.09 – 至今</span></time>
       </div>
-      <p lang="en">B.S. in Intelligent Science and Technology, School of Software Engineering</p>
-      <p lang="zh">软件工程学院 · 智能科学与技术专业 · 本科</p>
+      <p lang="en">B.Eng. in Intelligent Science and Technology, School of Software Engineering</p>
+      <p lang="zh">软件工程学院 · 智能科学与技术专业 · 工学学士（在读）</p>
     </section>
     <section id="-research-projects">
       <h2><span lang="en">Research Experience</span><span lang="zh">研究方向与项目</span></h2>
@@ -70,7 +70,7 @@
           <h3 lang="en">{{ project.en | escape }}</h3><h3 lang="zh">{{ project.zh | escape }}</h3>
           <p lang="en">{{ project.summary_en | escape }}</p><p lang="zh">{{ project.summary_zh | escape }}</p>
           <p class="meta" lang="en">{{ project.program_en | escape }}</p><p class="meta" lang="zh">{{ project.program_zh | escape }}</p>
-          <time>{{ project.period }}</time>
+          <span class="meta"><span lang="en">{{ project.period_en }}</span><span lang="zh">{{ project.period_zh }}</span></span>
           {% if project.completed %}<small><span lang="en">Completed</span><span lang="zh">已结题</span></small>{% endif %}
         </article>
       {% endfor %}
@@ -112,7 +112,7 @@
           <details class="series">
             <summary>
               <strong><span lang="en">{{ series[1].en }}</span><span lang="zh">{{ series[1].zh }}</span></strong>
-              <span class="years">{% for award in entries %}{{ award.date | slice: 0, 4 }}{% unless forloop.last %} · {% endunless %}{% endfor %}</span>
+              <span class="years">{% include honor-summary.html %}</span>
             </summary>
             {% include records.html %}
           </details>

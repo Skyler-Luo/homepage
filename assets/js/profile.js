@@ -119,6 +119,8 @@
     return Math.max(header.offsetHeight, parseFloat(getComputedStyle(root).scrollPaddingTop)) + 2;
   }
 
+  let previousScroll = window.scrollY;
+  let fadeTimer;
   function updateNavigation() {
     const offset = readingLine();
     let active = links[0];
@@ -140,6 +142,13 @@
     const progress = distance > 0 ? Math.min(1, Math.max(0, scrollY / distance)) : 0;
     back.style.setProperty('--progress', progress + 'turn');
     back.hidden = scrollY < innerHeight * 0.7;
+    if (scrollY !== previousScroll) {
+      clearTimeout(fadeTimer);
+      const readingDown = scrollY > previousScroll && distance - scrollY > 80;
+      back.classList.toggle('dimmed', readingDown);
+      if (readingDown) fadeTimer = setTimeout(() => back.classList.remove('dimmed'), 650);
+      previousScroll = scrollY;
+    }
     header.classList.toggle('scrolled', scrollY > 4);
   }
 
@@ -180,8 +189,10 @@
       toggleMenu(false);
     }
   });
-  header.addEventListener('focusout', event => {
-    if (event.relatedTarget && !header.contains(event.relatedTarget)) toggleMenu(false);
+  document.addEventListener('focusin', event => {
+    if (header.classList.contains('expanded') && !event.target.closest('#sections, #menu')) {
+      toggleMenu(false);
+    }
   });
   mobile.addEventListener('change', () => toggleMenu(false));
   system.addEventListener('change', applyTheme);
